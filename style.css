@@ -1,0 +1,85 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+margin-top: 50px;
+}
+
+.input-container input{
+    margin-top: 20px;
+    border: none;
+    outline: none;
+    transition: background-color 1.5s ease;
+}
+
+.input-container input[type=text]{
+    max-width: 70%;
+    padding: 20px;
+    font-size: 20px;
+    font-weight: bold;
+    background-color: beige;
+    cursor: pointer;
+    color: #000000;
+}
+
+.input-container input[type=button]{
+    max-width: 30%;
+    padding: 20px;
+    font-size: 20px;
+    margin-left: 20px;
+    font-weight: bold;
+    width: 100px;
+    color:#000000;
+    cursor: pointer;
+}
+.li {
+    margin-top: 20px;
+    list-style-type: none;
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: none;
+    width: 430px;
+    height: 50px;
+    background-color: #f5f5dc;
+    color: #000000;
+}
+.li p{
+    margin-left: 20px;
+    flex-grow: 1;
+   font-weight: bold;
+}
+.button{
+  border: none;
+  outline: none;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 15px;
+  padding: 4px;
+  background: none;
+  margin-right: 10px;
+}
+.delbtn{
+    color: #df3232;
+}
+.editbtn{
+    color: rgb(29, 180, 29);
+}
+
+.completed {
+  text-decoration: line-through;
+  color: gray;
+}
+
+.checkbox {
+  transform: scale(1.5);   /* size */
+  margin-left: 20px;
+  cursor: pointer;
+}
